@@ -1,0 +1,1 @@
+const m=document.querySelector('.menu'),l=document.querySelector('.links');m.addEventListener('click',()=>l.classList.toggle('show'));
